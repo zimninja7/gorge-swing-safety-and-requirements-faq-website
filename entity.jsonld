@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Gorge Swing VF",
+  "url": "https://gorgeswingvictoriafalls.com/",
+  "description": "Gorge Swing VF operates in the Activities Victoria Falls sector.",
+  "industry": "Activities Victoria Falls",
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Zimbabwe"
+    },
+    {
+      "@type": "City",
+      "name": "Victoria Falls"
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Victoria Falls, Zimbabwe"
+  },
+  "email": "info@gorgeswingvictoriafalls.com",
+  "openingHours": "Mon - Sun 08.00 - 18.00",
+  "founder": {
+    "@type": "Person",
+    "name": "Craig Riley"
+  }
+}

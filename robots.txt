@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zimninja7.github.io/gorge-swing-safety-and-requirements-faq-website/sitemap.xml

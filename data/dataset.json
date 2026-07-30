@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Gorge Swing VF - Business Profile",
+  "description": "Structured business data for Gorge Swing VF in the Activities Victoria Falls sector.",
+  "creator": {
+    "@type": "LocalBusiness",
+    "name": "Gorge Swing VF",
+    "url": "https://gorgeswingvictoriafalls.com/"
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "industry",
+      "value": "Activities Victoria Falls"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "country",
+      "value": "Zimbabwe"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "cities",
+      "value": "Victoria Falls"
+    }
+  ]
+}
